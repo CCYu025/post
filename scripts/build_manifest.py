@@ -24,7 +24,7 @@ def extract_title(html_path: Path) -> str:
 
 def find_hero(folder: Path) -> str | None:
     for f in sorted(folder.iterdir()):
-        if "hero" in f.name.lower() and f.suffix.lower() == ".png":
+        if "hero" in f.name.lower() and f.suffix.lower() in (".png", ".svg", ".webp"):
             return f.relative_to(BASE).as_posix()
     return None
 
