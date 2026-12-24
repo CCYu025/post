@@ -1,6 +1,11 @@
 {
   "news": [
     {
+      "date": "2026-12-23",
+      "path": "news/2026-12-23/2026-12-23.html",
+      "title": "AI 情報日刊 — 2026-12-23"
+    },
+    {
       "date": "2026-07-20",
       "path": "news/2026-07-20/2026-07-20.html",
       "title": "AI 情報日刊 — 2026-07-20"
@@ -44,14 +49,15 @@
       "date": "2026-07-08",
       "path": "news/2026-07-08/2026-07-08.html",
       "title": "AI 情報日刊 — 2026-07-08"
-    },
-    {
-      "date": "2026-07-07",
-      "path": "news/2026-07-07/2026-07-07.html",
-      "title": "AI 情報日刊 — 2026-07-07"
     }
   ],
   "summary": [
+    {
+      "date": "2026-12-23",
+      "path": "summary/20261223_MelRobbins_LetThem_magazine_brief/20261223_MelRobbins_LetThem_magazine_brief.html",
+      "title": "管不了的，就讓它去（Let Them） — 知識刊",
+      "hero": "summary/20261223_MelRobbins_LetThem_magazine_brief/hero.svg"
+    },
     {
       "date": "2026-07-08",
       "path": "summary/20260708_system_design_swe/system_design_swe_magazine.html",
@@ -105,12 +111,6 @@
       "path": "summary/20260612_mel_robbins_mindset_reset/mel_robbins_mindset_reset_magazine.html",
       "title": "心態重設：把心理習慣重新交回自己手上",
       "hero": "summary/20260612_mel_robbins_mindset_reset/hero_mindset_reset_morning.png"
-    },
-    {
-      "date": "2026-06-11",
-      "path": "summary/20260611_karpathy_vibe_coding_agentic_engineering/karpathy_agentic_engineering_magazine.html",
-      "title": "從 Vibe Coding 到 Agentic Engineering：Karpathy 給 AI 軟體工程師的下一個分水嶺",
-      "hero": "summary/20260611_karpathy_vibe_coding_agentic_engineering/hero_agentic_engineering_cockpit.png"
     }
   ]
 }
