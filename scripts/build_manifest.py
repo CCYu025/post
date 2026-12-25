@@ -29,7 +29,7 @@ def find_hero(folder: Path) -> str | None:
     return None
 
 
-def scan_news(limit: int = 10) -> list[dict]:
+def scan_news() -> list[dict]:
     news_dir = BASE / "news"
     if not news_dir.exists():
         return []
@@ -39,7 +39,7 @@ def scan_news(limit: int = 10) -> list[dict]:
         key=lambda d: d.name,
         reverse=True,
     )
-    for folder in folders[:limit]:
+    for folder in folders:
         html_files = sorted(folder.glob("*.html"))
         if not html_files:
             continue
@@ -52,7 +52,7 @@ def scan_news(limit: int = 10) -> list[dict]:
     return results
 
 
-def scan_summary(limit: int = 10) -> list[dict]:
+def scan_summary() -> list[dict]:
     summary_dir = BASE / "summary"
     if not summary_dir.exists():
         return []
@@ -62,7 +62,7 @@ def scan_summary(limit: int = 10) -> list[dict]:
         key=lambda d: d.name,
         reverse=True,
     )
-    for folder in folders[:limit]:
+    for folder in folders:
         # Prefer *_magazine_brief.html, fall back to any .html
         html_files = sorted(folder.glob("*_magazine_brief.html"))
         if not html_files:
