@@ -1,6 +1,11 @@
 {
   "news": [
     {
+      "date": "2026-12-24",
+      "path": "news/2026-12-24/2026-12-24.html",
+      "title": "AI 情報日刊 — 2026-12-24"
+    },
+    {
       "date": "2026-12-23",
       "path": "news/2026-12-23/2026-12-23.html",
       "title": "AI 情報日刊 — 2026-12-23"
@@ -52,6 +57,12 @@
     }
   ],
   "summary": [
+    {
+      "date": "2026-12-24",
+      "path": "summary/20261224_Huberman_SleepToolkit_magazine_brief/20261224_Huberman_SleepToolkit_magazine_brief.html",
+      "title": "睡好，是一整天的事（Sleep Toolkit） — 知識刊",
+      "hero": "summary/20261224_Huberman_SleepToolkit_magazine_brief/hero.svg"
+    },
     {
       "date": "2026-12-23",
       "path": "summary/20261223_MelRobbins_LetThem_magazine_brief/20261223_MelRobbins_LetThem_magazine_brief.html",
