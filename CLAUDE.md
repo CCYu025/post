@@ -54,7 +54,7 @@ python -m http.server 8765
 | news | `news/YYYY-MM-DD/` | `YYYY-MM-DD.html` |
 | summary | `summary/YYYYMMDD_作者_主題_magazine_brief/` | `*_magazine_brief.html` |
 
-`build_manifest.py` 依資料夾名稱倒序排列（最新在前），從 `<title>` tag 擷取標題，並尋找名稱含 `hero` 的 `.png` 作為封面圖。
+`build_manifest.py` 收錄**全部**文章（不設篇數上限，否則舊文會從文章庫消失），依資料夾名稱倒序排列（最新在前），從 `<title>` tag 擷取標題，並尋找名稱含 `hero` 的 `.png` 作為封面圖。
 
 ### index.html 設計系統
 

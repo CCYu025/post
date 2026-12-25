@@ -6,9 +6,16 @@ on:
     paths:
       - "news/**"
       - "summary/**"
+      - "scripts/build_manifest.py"
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+# 連續 push 時排隊執行，避免多個 job 同時寫回 main
+concurrency:
+  group: update-manifest
+  cancel-in-progress: false
 
 jobs:
   update-manifest:
@@ -18,15 +25,26 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate manifest.json
-        run: python scripts/build_manifest.py
-
-      - name: Commit manifest if changed
+      - name: Generate and commit manifest.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json
-          git diff --staged --quiet || (
-            git commit -m "chore: update manifest.json [skip ci]" &&
-            git push
-          )
+          # 執行期間 main 可能又有新 commit：push 被拒就同步最新版、重新產生再試
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/build_manifest.py
+            git add manifest.json
+            if git diff --staged --quiet; then
+              echo "manifest.json already up to date"
+              exit 0
+            fi
+            git commit -m "chore: update manifest.json [skip ci]"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt), retrying"
+            sleep $((attempt * 3))
+          done
+          echo "::error::manifest.json could not be pushed after 5 attempts"
+          exit 1
