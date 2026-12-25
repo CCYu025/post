@@ -49,11 +49,6 @@
       "date": "2026-07-09",
       "path": "news/2026-07-09/2026-07-09.html",
       "title": "AI 情報日刊 — 2026-07-09"
-    },
-    {
-      "date": "2026-07-08",
-      "path": "news/2026-07-08/2026-07-08.html",
-      "title": "AI 情報日刊 — 2026-07-08"
     }
   ],
   "summary": [
@@ -116,12 +111,6 @@
       "path": "summary/20260616_success_systems_ali_abdaal/success_systems_ali_abdaal_magazine.html",
       "title": "成功很難，直到你把生活做成系統｜Ali Abdaal 影片摘要",
       "hero": "summary/20260616_success_systems_ali_abdaal/hero_success_systems_workspace.png"
-    },
-    {
-      "date": "2026-06-12",
-      "path": "summary/20260612_mel_robbins_mindset_reset/mel_robbins_mindset_reset_magazine.html",
-      "title": "心態重設：把心理習慣重新交回自己手上",
-      "hero": "summary/20260612_mel_robbins_mindset_reset/hero_mindset_reset_morning.png"
     }
   ]
 }
