@@ -1,6 +1,11 @@
 {
   "news": [
     {
+      "date": "2026-12-25",
+      "path": "news/2026-12-25/2026-12-25.html",
+      "title": "AI 情報日刊 — 2026-12-25"
+    },
+    {
       "date": "2026-12-24",
       "path": "news/2026-12-24/2026-12-24.html",
       "title": "AI 情報日刊 — 2026-12-24"
@@ -192,6 +197,12 @@
     }
   ],
   "summary": [
+    {
+      "date": "2026-12-25",
+      "path": "summary/20261225_ModernWisdom_ProductivityDebt_magazine_brief/20261225_ModernWisdom_ProductivityDebt_magazine_brief.html",
+      "title": "你不是落後，你只是欠了一筆還不完的債 — 知識刊",
+      "hero": "summary/20261225_ModernWisdom_ProductivityDebt_magazine_brief/hero.svg"
+    },
     {
       "date": "2026-12-24",
       "path": "summary/20261224_Huberman_SleepToolkit_magazine_brief/20261224_Huberman_SleepToolkit_magazine_brief.html",
