@@ -1,6 +1,11 @@
 {
   "news": [
     {
+      "date": "2026-12-28",
+      "path": "news/2026-12-28/2026-12-28.html",
+      "title": "AI 情報日刊 — 2026-12-28"
+    },
+    {
       "date": "2026-12-25",
       "path": "news/2026-12-25/2026-12-25.html",
       "title": "AI 情報日刊 — 2026-12-25"
@@ -197,6 +202,12 @@
     }
   ],
   "summary": [
+    {
+      "date": "2026-12-28",
+      "path": "summary/20261228_MorganHousel_PsychologyOfMoney_magazine_brief/20261228_MorganHousel_PsychologyOfMoney_magazine_brief.html",
+      "title": "你沒花掉的錢，才是你的財富 — 知識刊",
+      "hero": "summary/20261228_MorganHousel_PsychologyOfMoney_magazine_brief/hero.svg"
+    },
     {
       "date": "2026-12-25",
       "path": "summary/20261225_ModernWisdom_ProductivityDebt_magazine_brief/20261225_ModernWisdom_ProductivityDebt_magazine_brief.html",
