@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AI 進了你的電腦，誰來驗它？ — 知識刊</title><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Libre+Bodoni:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#141210;--paper:#f4efe6;--ink:#1c1917;--muted:#8a8175;--accent:#b3352b;--line:#d8cfbe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif}
+.page{max-width:880px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px rgba(0,0,0,.6)}
+.masthead{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;border-bottom:3px double var(--ink);font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.masthead .brand{font-family:"Noto Serif TC",serif;font-weight:900;font-size:34px;letter-spacing:.35em}
+.masthead .brand i{color:var(--accent);font-style:normal}
+.hero img{width:100%;display:block}
+.headline{padding:44px 40px 8px}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
+h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:52px;line-height:1.25}
+h1 em{color:var(--accent);font-style:normal}
+.standfirst{font-family:"Noto Serif TC",serif;font-size:19px;line-height:1.9;color:#45403a;margin-top:20px}
+.meta{display:flex;gap:24px;flex-wrap:wrap;padding:20px 40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:28px;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.meta a{color:var(--accent);text-decoration:none}
+.body{padding:36px 40px 8px;font-size:17px;line-height:2}
+.body p{margin-bottom:22px}
+.body h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:27px;margin:40px 0 16px;padding-top:24px;border-top:1px solid var(--line)}
+.body h2 .no{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent);letter-spacing:.2em;display:block;margin-bottom:6px}
+figure{margin:28px -40px}
+figure img{width:100%;display:block}
+figcaption{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--muted);text-align:center;padding:10px 40px 0;text-transform:uppercase}
+.pull{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:700;line-height:1.7;text-align:center;padding:32px 60px;margin:32px 0;border-top:3px double var(--ink);border-bottom:3px double var(--ink)}
+.pull span{color:var(--accent)}
+ul{margin:0 0 22px 22px}
+li{margin-bottom:10px}
+.action{background:#1c1917;color:var(--paper);padding:32px 40px;margin:40px -40px 0}
+.action .kicker{color:#d8a49c}
+.action p{font-family:"Noto Serif TC",serif;font-size:19px;line-height:1.9}
+footer{padding:24px 40px 40px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;color:var(--muted);line-height:2}
+@media(max-width:640px){h1{font-size:34px}.headline,.body{padding-left:22px;padding-right:22px}figure,.action{margin-left:-22px;margin-right:-22px}.masthead{padding:16px 22px}.masthead .brand{font-size:24px}.pull{padding:24px 10px}}
+</style>
+<style>.tag{display:inline-block;border:1px solid var(--accent);color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;padding:3px 10px;margin-bottom:12px}.view{background:#efe7d7;border-left:4px solid var(--accent);padding:18px 22px;margin:24px 0}.view b{color:var(--accent)} .src{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted)} .src a{color:var(--accent)}</style></head><body>
+<div class="page">
+<div class="masthead"><span>Knowledge Magazine</span><span class="brand">知識刊<i>.</i></span><span>AI 情報日刊</span></div>
+<div class="hero"><img src="hero.svg" alt="暗色未來空間中，透明筆電被罩在霓虹玻璃檢驗艙內掃描，隱藏隔間化作粉色粒子散出"></div>
+<div class="headline"><div class="kicker">AI Daily · 2026-12-30 · 週三刊</div>
+<h1>AI 進了你的電腦，<br>誰來<em>驗</em>它？</h1>
+<p class="standfirst">這兩天的三則新聞，問的是同一件事的不同面：Anthropic 承認在 Claude 桌面版裡放過一個沒先說明的裝置檢查，程式碼比測試需要的更寬，現已關閉，公司表示正在刪除資料；OpenAI 的 BSD 完整版證明，外部機器檢查 88 項全數通過，但「敘述是否等於猜想」仍要人判；AWS 則把 OpenAI 的 agent 迴圈搬上自家雲端託管，用三把分開的權限鑰匙決定它能碰什麼。AI 越深入你的電腦與工作，信任就越不能靠感覺，要靠驗證、揭露與權限設計。</p></div>
+<div class="meta"><span>2026-12-30</span><span>3 則 · 逐則回查來源</span><span>為什麼重要</span></div>
+<div class="body">
+
+<h2><span class="no">01 · Hidden Check Removed</span>沒先說明的裝置檢查，Anthropic 關閉並表示正在刪資料</h2>
+<span class="tag">新事件（官方揭露）</span>
+<p>Anthropic 12 月 29 日在官方說明頁揭露：它在 Claude Desktop 跑過一個防詐騙測試，期間為 12 月 15 至 27 日，觸及使用桌面版的 Free、Pro、Max 與 Ultra 帳號中不到 10%；Team、Enterprise、API 帳號與終端機版 Claude Code 從未被納入，但個人帳號即使在工作裝置上使用，也可能被包含。測試目的是辨識大量建立假帳號、轉售給被停權者或不支援地區使用者的行為。現在測試已對所有人關閉，收集的資料正在刪除（法律要求保留的有限情況除外），更新桌面版即可移除已停用的程式碼；iOS 與 Android 版也有相關測試程式碼，同樣已關閉、不再收集，後續更新會移除。</p>
+<p>關鍵在 Anthropic 自己承認的那句：它的本意是只收集有限資料防濫用，但「這段程式碼比測試所需的更寬，本可能存取到我們並未收集的資料」，並承諾未來類似測試會更透明。公司主張測試沒有讀取對話、文件或輸入內容，也不能控制使用者的電腦；依官方說明，收集內容依裝置而異，包括雜湊後的裝置識別碼（機器 ID、硬體序號、TPM 公鑰）、硬體規格（處理器、記憶體、顯示卡、磁碟型號）、作業系統版本與磁碟加密、防毒狀態、連線類型（含是否使用 VPN／proxy），以及時區、語言與國家等地區資訊；是否遠端存取或由雇主／學校管理也在範圍內。這是公司放在 app 裡的檢查程式，不是 AI 模型自己去查你的電腦。這件事先被外部開發者拆解發現、引發反彈，官方才出面說明——順序本身就是問題的一部分。看到名為 Umber Finch 的檔案，也不代表資料已被收集；官方說那是 app 向伺服器請求許可時建立的。</p>
+<div class="view"><b>為什麼重要｜</b>防詐騙是正當目的，但「目的正當」不等於「可以不先說」。當 AI 助手住進你的電腦、能碰你的檔案，廠商在背景多放一段檢查程式碼，信任成本由使用者承擔。這次的教訓很具體：檢查的範圍要能被外部驗證、揭露要在事前而非被拆穿之後。對一般使用者，實際動作只有一個：把 Claude Desktop（與手機版）更新到最新版，移除停用程式碼。</div>
+<p class="src">來源：<a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Anthropic 官方說明頁（12 月 29 日更新，原始來源）</a>。「未讀取對話／文件」與收集範圍為公司主張；程式碼「比測試所需更寬」為官方自承。穩定版移除版本為 20.3155.2。</p>
+
+<figure><img src="finch.svg" alt="暗色桌面上的筆電旁，一隻發光的幾何小鳥飛向敞開的暖光門口並化作粒子"><figcaption>Removed, Not Just Switched Off · 概念插圖</figcaption></figure>
+
+<h2><span class="no">02 · 88 of 88</span>BSD 完整版證明：修補後機器檢查全過，人還沒點頭</h2>
+<span class="tag">接續報導（驗證完成，學界認可未定）</span>
+<p>昨天我們報導 OpenAI 宣稱證明 BSD 猜想完整版時，外部驗證還停在 70/88。今天進度更新：MIT 數學家 Andrew Sutherland 的驗證頁 12 月 29 日 06:46 UTC 更新，11 項挑戰各 8 項檢查、合計 88 項全數通過，沒有駁回。其中只有 2 項挑戰是在已發布版本上通過，包括 BSD 主定理在內的其餘 9 項挑戰，是在套用作者送來的兩個修補後才通過——直接以已發布版通過的 2 項並不是 BSD 主定理；已發布版本上，Lean 核心因記憶體不足無法完成那 9 項的檢查。檢查方式相當嚴格：證明在斷網的機器上匯出，再到從未拿到證明原始碼的新機器上，由多套獨立核心逐項重驗，並確認定理敘述與挑戰檔一致、只用了允許的公理。</p>
+<p>但 Sutherland 明寫了界線：被檢查的是 OpenAI 挑戰檔裡的敘述；這些敘述是否如範圍文件與手稿所宣稱的那樣、是否正是數學界所說的 BSD 猜想，是檢查回答不了的另一個問題。換句話說，機器已確認「這段程式證明了它被給定的敘述」，人還要確認「那個敘述就是那個猜想」。加上手稿未經同行評審、Clay 獎金規則要求正式發表與學界普遍接受，這件事的狀態是：驗證這一關過了，認可那一關還沒開始。</p>
+<div class="view"><b>為什麼重要｜</b>這是 AI 時代驗證分工的範本：邏輯正確性交給機器（快、嚴、可重跑），問題定義交給人（慢、需要理解）。以後看到任何「AI 已證明／已完成」的宣稱，先拆成兩問：機器驗過的是哪個敘述？那個敘述等於宣稱嗎？兩問都過，才算數。</div>
+<p class="src">來源：<a href="https://math.mit.edu/~drew/full-bsd/">Sutherland 完整版驗證頁（12 月 29 日 06:46 UTC 更新，原始來源）</a>。88/88 中 9 項為套用作者兩修補後的版本；敘述是否等於猜想，驗證頁明言不在檢查範圍。</p>
+
+<figure><img src="proof.svg" alt="發光的透明玻璃頁堆成高塔，底座是攤開的光之書，一圈綠色勾選光點環繞塔身"><figcaption>All 88 Checks Passed, Meaning Still Human · 概念插圖</figcaption></figure>
+
+<h2><span class="no">03 · Managed Agents</span>AWS 託管 OpenAI 的 agent 迴圈，權限拆成三把鑰匙</h2>
+<span class="tag">新事件（預覽版）</span>
+<p>AWS 12 月 28 日發表 Amazon Bedrock Managed Agents for OpenAI（BMA）預覽版：把 OpenAI Codex 背後的 agent 迴圈——問模型下一步、用工具執行、讀結果、再繼續——搬到 Amazon Bedrock 上託管運行。分工是刻意的：推論與對話狀態留在 Bedrock，實際執行指令與本地工具的環境由客戶自己提供（自架主機、AWS 託管的 AgentCore runtime，或完全不用執行環境）。Session 是持久的，任務可以隔幾小時甚至幾天再接續；每一步都留下可事後檢查的紀錄，包括指令、結束碼與輸出。預覽期間 BMA 本身不另收費，只付模型推論與所用 AWS 資源，僅在部分 Region 提供。</p>
+<p>這則新聞真正的重點在權限設計。AWS 把身分拆成三個：呼叫 API 的應用程式、agent 執行工作時扮演的角色、指令實際運行時的身分，各自最小權限；請求用 IAM 簽章而非 API 金鑰，CloudTrail 會自動記錄管理事件；但送訊息、讀 session 紀錄屬於 data events，要另外開啟且會收費，session 刪除後其紀錄也不再保留在服務上，需先匯出。遠端 MCP 工具走 AgentCore gateway，不在客戶的執行環境裡跑。官方同時警告：指令能碰到執行環境能碰到的一切，所以要給專用工作區、只放任務需要的檔案與憑證；文件與工具結果要當作不可信輸入（可能夾帶指示劫持 agent），有外部效果的動作要保留人在迴路中。換句話說，託管解決的是「迴圈不用自己養」，不是「責任不用自己負」。</p>
+<div class="view"><b>為什麼重要｜</b>Agent 從聊天視窗走進企業系統後，競爭點從模型聰不聰明，變成誰能被放心授權：權限怎麼拆、紀錄怎麼查、出事誰負責。BMA 把這套做成產品，顯示 AWS 把稽核與權限設計做進了託管 agent——這也是一般人未來判斷任何 AI 服務值不值得信任時，可以直接套用的清單。</div>
+<p class="src">來源：<a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS 官方部落格（12 月 28 日，原始來源）</a>。為預覽版，Region 與價格以官方文件為準；三身分權限與不可信輸入警告均出自官方安全章節。</p>
+
+<figure><img src="agent.svg" alt="雲端平台上懸浮發光的 agent 迴圈光環，三把鑰匙各守一段，工具圖示被圍在下方沙盒中"><figcaption>Three Keys, One Agent · 概念插圖</figcaption></figure>
+
+<div class="view"><b>三則合看｜</b>今天的主題是「驗」：沒揭露的檢查被拆穿後關閉、巨大證明被機器逐項驗完、託管 agent 把權限與紀錄做成設計。AI 進駐電腦與雲端的速度不會慢下來，慢下來的是我們該給信任的速度——先驗，再信。</div>
+<div class="pull">先驗，<br><span>再信</span>。</div>
+
+</div>
+<footer>知識刊 AI 情報日刊 · 2026-12-30（週三刊）<br>第 01 則收集範圍為 Anthropic 主張，官方自承程式碼比測試所需更寬；第 02 則 88/88 為機器檢查結果，敘述是否等於 BSD 猜想未經學界認可；第 03 則為預覽版，Region 與價格以官方文件為準。</footer>
+</div>
+</body></html>
