@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知識刊・AI 情報 2027-01-01｜2027，AI 不只要變強，還要不走樣</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Noto+Serif+TC:wght@400;600;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-snap-type:y mandatory}
+html.free{scroll-snap-type:none}
+body{background:#070b14;color:#f2ead8;font-family:"Noto Serif TC",serif}
+.layer{min-height:100svh;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:24px 20px 40px;background-size:cover;background-position:center}
+.layer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,20,.25),rgba(7,11,20,.55) 55%,rgba(7,11,20,.92))}
+.inner{position:relative;max-width:720px;margin:0 auto;width:100%}
+.kicker{font-family:"JetBrains Mono",monospace;color:#e8b34b;letter-spacing:.18em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(34px,9vw,64px);line-height:1.15;font-weight:900;margin:12px 0}
+h2{font-size:clamp(24px,6.5vw,38px);line-height:1.3;font-weight:900;margin:10px 0}
+.tag{display:inline-block;border:1px solid #57d7e8;color:#57d7e8;border-radius:999px;padding:2px 12px;font-size:13px;margin-bottom:8px}
+.panel{max-height:0;overflow:hidden;opacity:0;transform:translateY(16px);transition:max-height .7s ease,opacity .6s ease,transform .6s ease;padding:0 2px}
+.layer.open .panel{max-height:200svh;overflow:visible;opacity:1;transform:none}
+.layer.open{padding-top:110px}
+.layer::after{content:"";position:absolute;inset:0;background:rgba(5,8,15,0);transition:background .7s ease;pointer-events:none}
+.layer.open::after{background:rgba(5,8,15,.78)}
+.inner{z-index:2}
+.tap{font-family:"JetBrains Mono",monospace;font-size:12px;color:#57d7e8;letter-spacing:.15em;margin-top:14px}
+.layer.open .tap{display:none}
+.panel p{line-height:1.85;font-size:16px;margin-bottom:14px}
+.why{border-left:3px solid #e8b34b;padding-left:12px}
+.src{font-size:13px;color:#b9c2d0}
+.gauge{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:9;display:flex;flex-direction:column;gap:18px;align-items:center}
+.gauge a{color:#8fa3bd;text-decoration:none;font-family:"JetBrains Mono",monospace;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.gauge i{width:9px;height:9px;border-radius:50%;border:2px solid #8fa3bd;display:block}
+.gauge a.on{color:#e8b34b}.gauge a.on i{background:#e8b34b;border-color:#e8b34b}
+.hint{text-align:center;color:#b9c2d0;font-family:"JetBrains Mono",monospace;font-size:12px;margin-top:18px;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.top{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;padding:16px 20px;background:linear-gradient(180deg,rgba(7,11,20,.85),transparent)}
+.top b{font-size:20px;letter-spacing:.3em}.top span{font-family:"JetBrains Mono",monospace;font-size:12px;color:#e8b34b}
+.big{font-size:clamp(44px,13vw,92px);font-weight:900;line-height:1.1}
+.layer.conclusion::before{background:linear-gradient(180deg,rgba(7,11,20,.55),rgba(7,11,20,.78) 55%,rgba(7,11,20,.96))}
+</style></head><body>
+<div class="top"><b>知識刊</b><span>AI DAILY · 2027-01-01</span></div>
+<nav class="gauge" id="gauge"></nav>
+
+<section class="layer" data-name="開場" style="background-image:url(hero.svg)"><div class="inner">
+<div class="kicker">AI 情報日刊 · 週五刊 · 元旦 · 3 則</div>
+<h1>2027，AI 不只要變強，<br>還要不走樣</h1>
+<div class="panel"><p>新年第一天，三則新聞指向同一個轉向：競爭不再只是誰的模型更聰明。Anthropic 把安全放到 2027 年的第一位，哪怕拖慢開發；SpaceX 被指用對手的模型訓練自家 Grok，雙方為「誰的資料、誰的界線」公開交鋒；阿里巴巴的新圖像模型，則把賣點押在改一百次也不走樣。</p><p>守得住、劃得清、穩得久——這是 2027 年 AI 的新考題。</p></div>
+<div class="tap">點擊顯示內容</div><div class="hint">往下潛 ∨</div></div></section>
+
+<section class="layer" data-name="01" style="background-image:url(shield.svg)"><div class="inner">
+<div class="kicker">01 · Security First</div>
+<h2>Anthropic 新年宣言：安全第一，哪怕模型變慢</h2>
+<span class="tag">接續報導</span>
+<div class="panel">
+<p>接續本週 Google 模型程式碼被複製走的事件：Anthropic 執行長 Dario Amodei 12 月 30 日在 X 上表示，Anthropic 將把安全列為新年第一優先——過去幾個月已把部分最優秀的能力研發人員調往安全部門，1 月還要再加強；他主張大幅提高安全投資，「即使這會拖慢模型開發」，並呼籲全產業來一場「向頂端競賽」（Race to the Top）的安全競賽。他也表態大致支持立法：把 AI 研發可用的運算量，與明確的安全里程碑掛鉤。</p>
+<p>同一天 Reuters 引述知情人士報導，Anthropic 在 Google 遭入侵的相近時間也偵測並挫敗了入侵嘗試，沒有任何東西被竊的跡象，原始碼、客戶與員工資料、模型與權重均未受影響；Reuters 無法確認兩起事件是否同一攻擊者。Amodei 本人也證實公司本週避開了攻擊，但坦言安全仍需大幅加強。換句話說，這不是勝利宣言，而是把「守門」正式排進開發時程表。</p>
+<p class="why"><b>為什麼重要｜</b>過去 AI 競賽的計分板是發布速度。現在一家前沿實驗室公開說「安全可以拖慢模型」，等於承認：模型本身就是高價值資產，守不住，變強只是替別人做嫁。2027 年看 AI 公司，除了看它發布什麼，也要看它願意為安全慢下來多少。</p>
+<p class="src">來源：Dario Amodei 12 月 30 日 X 貼文（經多家媒體轉述引文）；Reuters 12 月 30 日報導（知情人士說法，兩起入侵是否同一攻擊者未確認）。</p>
+</div><div class="tap">點擊顯示內容</div><div class="hint">往下潛 ∨</div></div></section>
+
+<section class="layer" data-name="02" style="background-image:url(mirror.svg)"><div class="inner">
+<div class="kicker">02 · Distillation Dispute</div>
+<h2>用對手的 AI 教自己的 AI？SpaceX 與 Anthropic 隔空交鋒</h2>
+<span class="tag">新事件（雙方說法不同）</span>
+<div class="panel">
+<p>《紐約時報》12 月 30 日報導，Elon Musk 的 SpaceX 工程師暗中用 Anthropic 的模型訓練自家聊天機器人 Grok——手法是「蒸餾」（distillation）：拿一個模型的答案去教另一個模型。蒸餾在業界普遍存在，但 Anthropic 與多數公司的服務條款明文禁止。報導引述現任與前任員工稱，Anthropic 高層投訴後，SpaceX 與 Tesla 員工的存取權上個月被「立即停用」，涉及數百名員工的 Grok 訓練專案被喊停；2026 年 1 月第一次被切斷後，部分工程師改用個人帳號與第三方服務繞道。</p>
+<p>Musk 同日在 X 上給了另一個版本：是他主動短暫切斷兩家公司對 Anthropic 模型的存取，原因是「受污染的資料」（tainted data）爭議——SpaceX 與 Tesla 的資料不該因為用了別人的 AI 工具處理，就變成對方的財產；爭議已快速解決，存取在幾天內恢復，Tesla 上週還簽了長期協議。他並稱 Grok 以約 130 兆 tokens 訓練，少量 Anthropic 程式範例「微不足道」。Anthropic 未回應 Reuters 的置評請求。值得注意的是，兩家公司同時是深度商業夥伴：Anthropic 依協議至 2029 年可能向 SpaceX 支付最高 1,205 億美元購買運算容量。</p>
+<p class="why"><b>為什麼重要｜</b>這場爭執表面是誰切斷誰，骨子裡是兩個未解問題：用別人的模型產出訓練自己的模型，算學習還是偷學？你的資料經過別人的 AI，權利歸誰？當競爭對手同時是供應商，這些界線遲早要寫進合約、甚至法庭。</p>
+<p class="src">來源：《紐約時報》12 月 30 日報導（經 Reuters 轉述，員工說法）；Musk 12 月 30 日 X 貼文（經 Reuters 轉述）；Anthropic 未回應置評。雙方說法不同，本文並列呈現。</p>
+</div><div class="tap">點擊顯示內容</div><div class="hint">往下潛 ∨</div></div></section>
+
+<section class="layer" data-name="03" style="background-image:url(canvas.svg)"><div class="inner">
+<div class="kicker">03 · The 100th Edit</div>
+<h2>改一百次不走樣：Qwen-Image-3.5 押注「穩定」</h2>
+<span class="tag">新事件（廠商宣稱，待獨立驗證）</span>
+<div class="panel">
+<p>阿里巴巴 Qwen 團隊 12 月 30 日發布圖像生成與編輯模型 Qwen-Image-3.5，官方部落格標題就叫「從生成到第一百次編輯」。它的主打不是更驚豔的第一張圖，而是耐改：官方宣稱連續編輯超過 100 輪，每次只改你指定的區域，其餘部分保持像素級一致——過去圖像模型常在改三到五次後，臉就漂移、文字就糊掉。官方示範包括逐字寫完一封手寫信（158 輪）、讓蒙娜麗莎換 500 套衣服而笑容不變。它還能一次吃進最多 10 張參考圖、直接輸出透明背景（RGBA）、渲染數十種語言的文字。</p>
+<p>使用方式是雲端 API（Alibaba Cloud Model Studio 與 QwenCloud），國際定價輸入圖每張 0.008 美元、輸出 1K 每張 0.012 美元、2K 每張 0.024 美元；發布時未宣布開放權重下載。提醒一句：「100 輪不走樣」目前是廠商自己的示範，尚無獨立第三方在相同條件下量測衰減程度，實際效果要等使用者實測。</p>
+<p class="why"><b>為什麼重要｜</b>生成一張好圖已經不稀奇，難的是改到第十版還像同一張。設計、電商、廣告的日常工作是反覆修改——誰能讓 AI「不走樣」，誰就從玩具變成工具。這正是 2027 年的新戰場：穩定。</p>
+<p class="src">來源：Qwen 官方部落格《Qwen-Image-3.5: From Generation to the 100th Edit》（12 月 30 日）與 Alibaba Cloud Model Studio 文件（功能、定價）；一致性數字為廠商宣稱，未經獨立驗證。</p>
+</div><div class="tap">點擊顯示內容</div><div class="hint">往下潛 ∨</div></div></section>
+
+<section class="layer conclusion" data-name="結論" style="background-image:url(hero.svg)"><div class="inner">
+<div class="kicker">三則合看 · 元旦</div>
+<div class="big">變強之後，<br>是不走樣。</div>
+<div class="panel"><p>2026 年的 AI 故事是能力競賽；2027 年開年這三則，講的都是能力之外的事：守得住自己的模型（安全優先）、劃得清彼此的界線（蒸餾之爭）、穩得住反覆的修改（百次編輯）。新的一年看 AI，除了問「它有多強」，不妨多問一句：「它穩不穩？」</p>
+<p class="src">知識刊 AI 情報日刊 · 2027-01-01（週五刊，元旦照常出刊）</p></div>
+</div></section>
+
+<script>
+const layers=[...document.querySelectorAll('.layer')],g=document.getElementById('gauge');
+layers.forEach((l,i)=>{const a=document.createElement('a');a.innerHTML='<i></i>'+l.dataset.name;a.onclick=()=>l.scrollIntoView({behavior:'smooth'});g.appendChild(a)});
+const dots=[...g.children];
+layers.forEach(l=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){dots.forEach((d,i)=>d.classList.toggle('on',layers[i]===e.target));layers.forEach(x=>{if(x!==e.target)x.classList.remove('open')})}}),{threshold:.55}).observe(l));
+let ty=0;addEventListener('touchstart',e=>ty=e.touches[0].clientY,{passive:true});let moved=false;addEventListener('touchmove',e=>{if(Math.abs(e.touches[0].clientY-ty)>12)moved=true},{passive:true});layers.forEach(l=>l.addEventListener('click',e=>{if(moved){moved=false;return}if(e.target.closest('a'))return;l.classList.toggle('open');document.documentElement.classList.toggle('free',!!document.querySelector('.layer.open'))}));
+let jumping=false;
+addEventListener('scroll',()=>{if(jumping)return;const open=document.querySelector('.layer.open');if(!open)return;const i=layers.indexOf(open);if(i<0||i>=layers.length-1)return;const nr=layers[i+1].getBoundingClientRect();if(nr.top<innerHeight*0.3){jumping=true;open.classList.remove('open');document.documentElement.classList.remove('free');layers[i+1].scrollIntoView({behavior:'smooth'});setTimeout(()=>jumping=false,1000)}},{passive:true});
+</script></body></html>

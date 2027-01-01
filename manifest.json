@@ -1,6 +1,11 @@
 {
   "news": [
     {
+      "date": "2027-01-01",
+      "path": "news/2027-01-01/2027-01-01.html",
+      "title": "AI 情報日刊 — 2027-01-01"
+    },
+    {
       "date": "2026-12-31",
       "path": "news/2026-12-31/2026-12-31.html",
       "title": "AI 情報日刊 — 2026-12-31"
@@ -217,6 +222,12 @@
     }
   ],
   "summary": [
+    {
+      "date": "2027-01-01",
+      "path": "summary/20270101_JimKwik_LearnFaster_magazine_brief/20270101_JimKwik_LearnFaster_magazine_brief.html",
+      "title": "學習，是可以練的超能力 — 知識刊",
+      "hero": "summary/20270101_JimKwik_LearnFaster_magazine_brief/hero.svg"
+    },
     {
       "date": "2026-12-30",
       "path": "summary/20261230_ChrisVoss_NeverSplitTheDifference_magazine_brief/20261230_ChrisVoss_NeverSplitTheDifference_magazine_brief.html",
